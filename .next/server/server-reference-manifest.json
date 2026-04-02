@@ -1,0 +1,14 @@
+{
+  "node": {
+    "6c4d806346c6668c50d1c50c350ff440cf54f7eb": {
+      "workers": {
+        "app/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CPriyanshu%20Shakya%5C%5CDesktop%5C%5CCode%5C%5Cinsta-downloader%5C%5Capp%5C%5Cactions.ts%22%2C%5B%22getInstagramMedia%22%5D%5D%5D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/page": "action-browser"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "7vnT3GofxNMn4AW8KcpIAcIYSkn8oUApfTdVIlR1lhM="
+}
